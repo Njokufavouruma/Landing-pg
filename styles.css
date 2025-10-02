@@ -1,0 +1,50 @@
+*{
+    border: 0px;
+    padding: 0px;
+    border: auto;
+}
+   
+.header{
+    background-color: blue;
+    font-size: 12px;
+    padding: 2px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header ul{
+    display: flex;
+    gap: 1rem;
+}
+.header ul li{
+    list-style: none;
+    font-size: 20px;
+    transition: 0.3s ease;
+}
+.header ul li a{
+    text-decoration: none;
+}
+.header ul li:hover{
+color: aliceblue;
+
+}
+.welcome{
+    height: 100vh;
+    background-image: url(image-cool-monkey-logo-design-illustrator-free-vector.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color:white;
+}
+.welcome h2{
+    font-size: 50px;
+}
+
+
+
+
