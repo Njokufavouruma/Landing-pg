@@ -43,8 +43,27 @@ color: aliceblue;
 }
 .welcome h2{
     font-size: 50px;
+    margin: 10px 0px;
 }
-
+.welcome p{
+    font-size: 20px;
+    margin: 20px 0px;
+}
+.welcome a{
+    font-size: 25px;
+    background-color: #5498ba;
+    border: 12px 20px;
+    color: #ffff;
+    padding: 5px 10px;
+    border-radius: 5%;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+.welcome a:hover{
+    background-color: #ffff;
+    color: #1a3340;
+    transition: 0.5s ease;
+}
 
 
 
